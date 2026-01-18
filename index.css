@@ -1,0 +1,212 @@
+body {
+    background-size: cover;
+    font-family:Georgia, 'Times New Roman', Times, serif;
+    font-weight: bold;
+    text-align: center;
+    min-height: 100vh;
+    margin: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-image: url(crowded.jpg);
+}
+
+h1 {
+    font-size: 36px;
+    font-weight: 700;
+    margin-top: 10px;
+    margin-bottom: 5px;
+    text-shadow: 0 4px 8px rgba(0,0,0,0.2);
+}
+
+
+h2 {
+    font-size: 30px;
+     margin-top: 10px;
+    margin-bottom: 10px;
+    text-shadow: 0 4px 8px rgba(0,0,0,0.2);
+    
+}
+
+h3 {
+    font-size: 90px;
+    font-weight: 800;
+    margin-top: 0;
+    margin-bottom: 20px;
+    color: #222;
+    text-shadow: 0 4px 8px rgba(0,0,0,0.2);
+}
+
+.container {
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 12px;
+    width: 420px;
+    max-width: 90%;
+    padding: 32px 20px;
+    background: rgba(255, 255, 255, 0.22);
+    backdrop-filter: blur(8px);
+    -webkit-backdrop-filter: blur(12px);
+
+    border-radius: 24px;
+    border: 1px solid rgba(255, 255, 255, 0.3);
+
+    box-shadow: 
+    0 20px 40px rgba(0,0,0,0.25),
+    inset 0 1px 1px rgba(255,255,255,0.4);
+    
+}
+
+button {
+    border: none;
+    padding: 14px;
+    color: white;
+    font-weight: bold;
+    width: 280px;
+    margin-bottom: 5px;
+    border-radius: 12px;
+    cursor: pointer;
+    box-shadow: 0 6px 15px rgba(0, 0, 0, 15);
+   transition: transform 0.2s ease, box-shadow 0.2s ease;
+    
+}
+
+button:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.3);
+}
+
+button:active {
+    transform: translateY(0);
+    box-shadow: 0 4px 10 px rgba(0, 0, 0, 0.2);
+}
+
+#increment-btn {
+    background: rgb(65, 65, 166);
+}
+
+#save-btn {
+    background: rgb(89, 158, 89);
+    margin-top: 18px;
+    opacity: 0.9;
+    font-size: 14px;
+}
+
+#decrease-btn {
+    background: rgb(164, 66, 66);
+}
+
+.density-status {
+    padding: 6px 14px;
+    border-radius: 999px;
+    font-size: 13px;
+}
+
+#status-el {
+  font-size: 14px;
+  letter-spacing: 1px;
+  margin: 16px 0 24px;
+  padding: 8px 20px;
+  transition: all 0.3s ease;
+}
+
+
+
+.calm {
+    background: #dcfce7;
+    color: #166534;
+    border-radius: 30px;
+    display: inline-block;
+    padding: 10px 20px;
+
+}
+
+.busy {
+    background: #fef9c3;
+    color: #854d0e;
+    border-radius: 30px;
+     display: inline-block;
+    padding: 10px 20px;
+}
+
+.critical {
+    background: #fee2e2;
+    color: #991b1b;
+    border-radius: 30px;
+     display: inline-block;
+    padding: 10px 20px;
+}
+
+
+
+
+
+/*animation for number*/
+@keyframes pop {
+    0% {
+        transform: scale(1);
+    }
+    50% {
+        transform: scale(1.15);
+    }
+    100% {
+        transform: scale(1);
+    }
+}
+
+.animate {
+    animation: pop 0.2s ease;
+}
+
+@media (max-width: 600px) {
+
+  h1 {
+    font-size: 24px;
+    text-align: center;
+  }
+
+  h2 {
+    font-size: 18px;
+  }
+
+  #count-el {
+    font-size: 52px;
+  }
+
+  #status-el {
+    font-size: 13px;
+    padding: 6px 16px;
+  }
+
+  button {
+    width: 100%;
+    font-size: 14px;
+    padding: 14px;
+    touch-action: manipulation;
+  }
+
+  #save-el {
+    font-size: 13px;
+    text-align: center;
+  }
+}
+@media (max-width: 600px) {
+  .container {
+    max-width: 100%;
+    width: 100%;
+    margin: 0;
+    padding: 20px 16px;
+
+    background: rgba(255, 255, 255, 0.18);
+    backdrop-filter: blur(6px);
+    border-radius: 16px;
+  }
+}
+
+@media (max-width: 600px) {
+  body {
+    padding: 24px;
+  }
+}
